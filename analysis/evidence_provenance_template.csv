@@ -1,0 +1,1 @@
+event_id,claim,source_image,artifact_path,artifact_type,tool_and_version,raw_record_identifier,raw_timestamp,timestamp_field,source_timezone,normalized_utc,extraction_method,evidence_export_path,evidence_hash,analyst_notes,verification_status

@@ -20,6 +20,10 @@ This timeline summarizes the most relevant events correlated from file-system, R
 The strongest cluster of evidence centers on Jimmy Wilson's pricing-related files, the encoded price list, `BCTextEncoder.exe`, and concealment-related browser artifacts. USB activity provides a possible data-movement path, but the available evidence does not establish a specific file transfer.
 
 
+## Rechecking this timeline
+
+Use [evidence_provenance_template.csv](evidence_provenance_template.csv) when re-examining the original E01. For every row, record the exact image path, tool/version, acquisition and extraction method, underlying registry key or filesystem record ID, timestamp field type, recorded timezone and normalization, and supporting exported evidence. Do not copy the dates above into the template as verified raw timestamps without re-extraction.
+
 ## Timestamp and provenance limitations
 
 These timestamps are **reported from the existing project investigation**, not independently re-extracted in this documentation revision. The dates/times in this high-level summary are *not* accompanied by per-event raw record IDs, filesystem timestamp type (created/modified/accessed/changed), time-zone conversion details, or exported source offsets. Accordingly, the chronology should be treated as **an investigation summary**, not a courtroom-grade timestamp reconstruction.

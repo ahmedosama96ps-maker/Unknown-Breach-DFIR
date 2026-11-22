@@ -76,7 +76,7 @@ G:\USERS\Jimmy Wilson\Desktop\BCTextEncoder.exe
 ## Repository Structure
 
 ```text
-Unknown-Breach-DFIR-GitHub/
+Unknown-Breach-DFIR/
 ├── README.md
 ├── DISCLAIMER.md
 ├── .gitignore
@@ -119,6 +119,10 @@ Unknown-Breach-DFIR-GitHub/
 - Threat-hunting with Velociraptor and VQL
 - Timeline reconstruction
 - Evidence correlation and forensic reporting
+
+## Evidence provenance worksheet
+
+A structured [provenance template](analysis/evidence_provenance_template.csv) is provided for future verification against the forensic image. It intentionally contains **no fabricated timestamps, record IDs, or artifact offsets**. Use the original forensic evidence to fill the fields before making event-level chronological claims.
 
 ## Timeline reliability and reproducibility
 
