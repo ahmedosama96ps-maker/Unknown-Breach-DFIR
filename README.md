@@ -83,6 +83,7 @@ Unknown-Breach-DFIR/
 ├── analysis/
 │   ├── artifact_summary.md
 │   ├── dataset_and_hashes.md
+│   ├── evidence_provenance_template.csv
 │   └── timeline.md
 ├── docs/
 │   ├── Digital_Forensics_Investigation_Report.pdf
@@ -122,11 +123,11 @@ Unknown-Breach-DFIR/
 
 ## Evidence provenance worksheet
 
-A structured [provenance template](analysis/evidence_provenance_template.csv) is provided for future verification against the forensic image. It intentionally contains **no fabricated timestamps, record IDs, or artifact offsets**. Use the original forensic evidence to fill the fields before making event-level chronological claims.
+A structured [provenance template](analysis/evidence_provenance_template.csv) is provided for future verification against the forensic image. It is a blank template: fill it from the original forensic evidence before making event-level chronological claims.
 
 ## Timeline reliability and reproducibility
 
-The [timeline](analysis/timeline.md) now explicitly identifies limits on timestamp interpretation, source-record references, and timezone assumptions. The displayed timestamps are a summary of the original investigation; this revision did **not** re-extract raw timestamps from the forensic image. For stronger evidence, preserve per-artifact paths, record IDs, timestamp types, timezone handling, and provenance links in a future controlled re-analysis.
+The [timeline](analysis/timeline.md) states its limits on timestamp interpretation, source-record references, and timezone assumptions. The timestamps summarize the original investigation and have **not** been re-extracted from the forensic image. For stronger evidence, preserve per-artifact paths, record IDs, timestamp types, timezone handling, and provenance links in a future controlled re-analysis.
 
 ## Important Forensic Notes
 

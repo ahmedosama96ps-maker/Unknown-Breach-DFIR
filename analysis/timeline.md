@@ -15,6 +15,8 @@ This timeline summarizes the most relevant events correlated from file-system, R
 | 2015-05-26 14:45 | `BCTextEncoder.exe` identified on Jimmy Wilson's Desktop | ShimCache + Velociraptor | Encoding tool potentially linked to the encoded price list |
 | 2015-05-26 14:46 | LNK/recent-document artifacts referenced `New Prices` and related files | Recent Documents / LNK | Supports user interaction with the pricing files |
 
+**Time zone:** Velociraptor reports the modified time of `BCTextEncoder.exe` as `2015-05-26T12:45:54Z` ([screenshot](../screenshots/05_velociraptor_threat_hunt.png)), two hours behind the 14:45 above, so these times are probably UTC+2. Confirm before relying on them.
+
 ## Timeline Assessment
 
 The strongest cluster of evidence centers on Jimmy Wilson's pricing-related files, the encoded price list, `BCTextEncoder.exe`, and concealment-related browser artifacts. USB activity provides a possible data-movement path, but the available evidence does not establish a specific file transfer.
@@ -26,7 +28,7 @@ Use [evidence_provenance_template.csv](evidence_provenance_template.csv) when re
 
 ## Timestamp and provenance limitations
 
-These timestamps are **reported from the existing project investigation**, not independently re-extracted in this documentation revision. The dates/times in this high-level summary are *not* accompanied by per-event raw record IDs, filesystem timestamp type (created/modified/accessed/changed), time-zone conversion details, or exported source offsets. Accordingly, the chronology should be treated as **an investigation summary**, not a courtroom-grade timestamp reconstruction.
+These timestamps are **reported from the existing project investigation**, not independently re-extracted. The dates/times in this high-level summary are *not* accompanied by per-event raw record IDs, filesystem timestamp type (created/modified/accessed/changed), time-zone conversion details, or exported source offsets. Accordingly, the chronology should be treated as **an investigation summary**, not a courtroom-grade timestamp reconstruction.
 
 Before using this timeline as formal forensic evidence, re-open the source image in the documented tools, export each relevant artifact with its exact path and record identifier, note whether timestamps are UTC or local, preserve timezone assumptions, and link the screenshot or exported record to each event. The linked [full forensic report](../docs/Digital_Forensics_Investigation_Report.pdf), [artifact summary](artifact_summary.md), and [screenshots](../screenshots/) provide existing review context but should not be confused with a complete artifact-by-artifact chain of custody.
 
